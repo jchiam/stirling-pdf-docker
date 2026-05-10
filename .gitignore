@@ -1,1 +1,5 @@
+# Runtime data
 data/
+
+# Local Claude Code settings (machine-specific, not shared)
+.claude/settings.local.json
