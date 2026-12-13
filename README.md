@@ -58,8 +58,8 @@ Data survives container restarts and image updates.
 
 | Tag | Size | Use when... |
 |---|---|---|
-| `latest` | ~1GB | Standard tools (current) |
-| `latest-fat` | ~2GB | Need OCR or advanced conversions |
-| `latest-ultra-lite` | ~500MB | Minimal footprint, basic ops only |
+| `3.6.0` | ~1GB | Standard tools (current) |
+| `3.6.0-fat` | ~2GB | Need OCR or advanced conversions |
+| `3.6.0-ultra-lite` | ~500MB | Minimal footprint, basic ops only |
 
-To switch variant, change the `image:` tag in `docker-compose.yml` and run `docker compose pull && docker compose up -d`.
+The image is pinned to a release, never `latest`. To upgrade or switch variant, change the `image:` tag in `docker-compose.yml` (releases: https://github.com/Stirling-Tools/Stirling-PDF/releases) and run `docker compose pull && docker compose up -d`.
